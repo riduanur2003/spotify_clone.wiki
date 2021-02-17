@@ -1,0 +1,1 @@
+the aim is to put done some pages to show that a knowledge base can be produced. The question is that what can be done with the help with git. Can this be done. 
